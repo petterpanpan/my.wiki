@@ -14,3 +14,5 @@ The mountains have no edges and heaven and earth are united, outstanding and unt
 
 
 We don't lack standard methods and systems for evaluating workload, but we also believe that if both parties work together based on a relationship of trust, you are entitled to be paid what you think is fair based on the value you provide, so that motivation can be incentivized. That is, of course, if the rest of the team believes that your compensation is also reasonable.
+
+web：www.321one.com
